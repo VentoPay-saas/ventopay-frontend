@@ -61,6 +61,10 @@ import SellerPaymentFromPaymentRoutes from './seller/payment-from-partner';
 import WaiterAppRoutes from './waiter/app';
 import WaiterOrderRoutes from './waiter/order';
 import SellerKitchenRoutes from './seller/kitchen';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 // ** Merge Routes
 const AllRoutes = [
